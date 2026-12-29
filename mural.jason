@@ -1,0 +1,7 @@
+{
+  "enabled": true,
+  "title": "Comunicado importante",
+  "message": "Texto que os colaboradores verão em destaque logo ao entrar no sistema.",
+  "tone": "warning",
+  "updatedAt": "2026-12-29T10:55:00.000Z"
+}
